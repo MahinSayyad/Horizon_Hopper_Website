@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+  }
+  
+  body, html {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .video-section {
+    position: relative;
+    height: 50vh;
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  .video-section video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .video-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    text-align: center;
+    z-index: 2;
+  }
+  
+  .fpackage-section {
+    height: 40vh;
+    background-color: rgb(181, 210, 243);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    width: 90%;
+    margin: auto;
+  }
+  
+  
+  
+  @media (max-width: 768px) {
+    .video-text {
+      font-size: 2rem;
+      padding: 0 1rem;
+    }
+  
+    .content-section p {
+      font-size: 1rem;
+      padding: 0 1rem;
+    }
+  }
+  .fpackagehead{
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-left: 4%;
+    font-weight: 900;
+  }
+  *{
+    text-decoration: none;
+  }
+  ul{
+   
+    float: right;
+    display: flex;
+    /*justify-content: space-between;*/
+   /* padding: 10px 30px;*/
+  
+   /* word-spacing: 3px;*/
+  }
+  li{
+    list-style: none;display: inline-block;
+    
+  }
+li a{
+    
+    color:navy;
+   /* padding: 10px 20px;*/
+    font-size: 20px;
+    font-weight: bold;margin-right: 25px;
+    text-decoration: none;
+    
+    
+}
+.headnav{
+font-family: calibri;padding-right: 15px;padding-left: 15px;
+}
+.logo a{
+text-decoration: none;font-size: 35px;font-weight: 600;color:red;
+}
+
+  .navdiv{
+    display: flex;align-items: center;justify-content: space-between;background-color: white;
+     
+    
+    /*background-color: rgb(24, 24, 116);*/
+    /*background-color: aqua*/  
+}
+li button{
+  border: navy;
+  
+}
+a{
+  float: right;
+    display: flex;
+}
+marquee{
+    background-color:rgb(24, 24, 116);
+    color: white;
+    height: 40px;
+    font-size: large;
+    
+    text-align: center;
+}
+.marq{
+    margin-top: 4px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+}
+
+/*.jammup1{
+  height: 250px;
+  width: 240px;
+  background-color: black;
+  margin-right: 80%;
+  object-fit: cover;
+}
+.jki1{
+  height:250px ;
+  width: 240px;
+  object-fit: cover;
+  border-radius: 30px;
+  
+}
+
+.text-on-img{
+  position: absolute;
+    top: 98%;
+    left: 13%;
+    transform: translate(-50%, -50%);
+    color:black;
+    font-size: large;
+    font-weight: 800;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    text-align: center;
+    z-index: 1;
+}MY ROUGH*/
+/*FOR THE PACKAGES*/
+
+.package-container {
+  display: flex;
+  gap: 20px; /* space between cards */
+  overflow-x: auto; /* scroll horizontally if needed */
+  padding: 20px;
+  
+  
+}
+
+.package {
+  flex: 0 0 auto; /* prevents shrinking and keeps width */
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  
+  height: 310px;
+}
+.package:hover{
+  color:crimson;
+}
+.package p:hover{
+  color: crimson;
+}
+
+.package img {
+  width: 100%;
+  border-radius: 5px;
+  height: 200px;
+}
+
+
+.package h5 {
+  margin: 10px 0 5px;
+}
+
+.package p {
+  margin: 0;
+  color:#555;
+}
+.package a{
+margin-right: 90px;/*mine*/
+}
+.package {
+  transition: transform 0.3s ease;
+}
+
+.package:hover {
+  transform: scale(1.05); /*  zoom in  end*/
+  z-index: 2;
+}
+.package-hp-container {
+  display: flex;
+  gap: 20px; /* space btn cards */
+  overflow-x: auto; /* scroll horizontally if needed */
+  padding: 20px;
+  
+  
+}
+
+.package-hp {
+  flex: 0 0 auto; /* prevents shrinking and keeps width */
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  
+  height: 310px;
+}
+.package-hp:hover{
+  color:crimson;
+}
+
+.package-hp img {
+  width: 100%;
+  border-radius: 5px;
+  height: 200px;
+}
+
+
+.package-hp h5 {
+  margin: 10px 0 5px;
+}
+.package-hp p {
+  margin: 0;
+  color:#555;
+}
+.package-hp a{
+margin-right: 90px;/*mine*/
+}
+.package-hp {
+  transition: transform 0.3s ease;
+}
+
+.package-hp:hover {
+  transform: scale(1.05); /* slightly zoom in  end*/
+  z-index: 2;
+}
+.about-summery{
+  height: 600px;
+  background-color: black;
+  color: white;
+  display: flex;
+  margin-top: 50px;padding: 20px;
+}
+.whyhh{
+  margin-top: 60px;
+  margin-left: 40px;
+  padding-top: 30px;
+}
+footer{
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #f1f1f1;
+  text-align: center;
+  padding: 10px 0;
+}
+footer.a{
+  height: 30px;
+  width: 30px;
+  font-size: x-large;
+}
+.second div{
+  margin-top: 30px;
+  padding: 20px;
+}
+.fpackagehead{
+  margin-bottom: 10px;padding: 10px;
+}
+html{
+  scroll-behavior: smooth;
+}

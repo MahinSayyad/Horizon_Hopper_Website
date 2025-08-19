@@ -1,0 +1,142 @@
+.navbar-brand{
+    
+    text-decoration: none;font-size: 30px;font-weight: 700;color:navy;
+}
+.mydiv{
+    height: auto;
+    width: 900px;
+    margin-top: 30px;
+    margin-left: 15%;
+   /* object-fit: cover;*/
+    
+}
+.images{
+    margin-top: 0;
+    height: auto;
+    width: auto;
+    margin-bottom: 50px;
+}
+.images img{
+    padding: 50px;
+    height: auto;
+    width: 900px;
+}
+.carousel-inner h5,p{
+    color: black;
+}
+.carousel-inner h5{
+    font-weight: bold;
+}
+.carousel-inner p{
+    font-weight: bold;
+}
+.book-recomandatn{
+    background-color: black;
+    color: white;
+    height: 200px;
+    width: 500px;
+   margin-left: 2%;
+    padding: 5px;
+    text-align: center;
+}
+.recdiv{
+    display: flex;
+    margin-top: 35px;
+}
+.book-recomandatn p{
+    color: white;
+   /* margin-left: 10%;*/
+}
+.recdiv button{
+    margin-top: 40px;
+  
+}
+.book-recomandatn button{
+margin-right: 10%;
+}
+.btn {
+    justify-content: center;
+    
+    /*background-color: aqua;*/
+    margin-left: 20px;
+}
+.package-hp-container {
+    display: flex;
+    gap: 20px; /* space between cards */
+    overflow-x: auto; /* scroll horizontally if needed */
+    padding: 20px;
+    
+    
+  }
+  
+  .package-hp {
+    flex: 0 0 auto; /* prevents shrinking and keeps width */
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    
+    height: 310px;
+  }
+  .package-hp:hover{
+    color:crimson;
+  }
+  .package-hp img {
+    width: 100%;
+    border-radius: 5px;
+    height: 200px;
+  }
+  .package-hp h5 {
+    margin: 10px 0 5px;
+  }
+  .package-hp p {
+    margin: 0;
+    color:#555;
+  }
+  .package-hp a{
+  margin-right: 90px;/*mine*/
+  }
+  .package-hp {
+    transition: transform 0.3s ease;
+  }
+  
+  .package-hp:hover {
+    transform: scale(1.05); /* slightly zoom in  end*/
+    z-index: 2;
+  }
+  .second div{
+    margin-top: 30px;
+    padding: 20px;
+  }
+  
+.images img:hover{
+    transform: scale(1.05); /* slightly zoom in  end*/
+    z-index: 2;
+}
+body {
+  padding-bottom: 80px; /* Adjust based on footer height */
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #f1f1f1;
+    text-align: center;
+    padding: 10px 0;
+    display: flex;
+}
+  footer a{
+    height: 30px;
+    width: 30px;
+    text-decoration: none;
+    font-size: x-large;
+  }
+footer ul{
+  list-style: none;
+  display: flex;
+}
+footer li{
+    margin-left: 15px;margin-right: 15px;
+}
